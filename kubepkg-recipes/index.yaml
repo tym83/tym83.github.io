@@ -1,5 +1,5 @@
 apiVersion: kubepkg.dev/v1alpha1
-generated: "2026-11-30T13:58:02Z"
+generated: "2026-12-07T13:46:22Z"
 kind: RepositoryIndex
 packages:
   ai-gpu:
